@@ -1,0 +1,2 @@
+# proyec-individual
+arma
